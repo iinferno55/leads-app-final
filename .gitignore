@@ -1,0 +1,38 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+venv/
+.venv/
+*.egg-info/
+
+# Database
+*.db
+*.db-shm
+*.db-wal
+
+# Logs
+logs/
+*.log
+
+# Debug/temp files
+debug_*.json
+*.backup
+*.txt
+!requirements.txt
+
+# IDE
+.vscode/
+.idea/
+
+# Claude internal
+.claude/
+
+# OS
+.DS_Store
+Thumbs.db
