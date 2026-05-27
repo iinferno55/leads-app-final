@@ -8,7 +8,6 @@ or phone number, and provides persistent call-tracking columns
 
 from __future__ import annotations
 
-import os
 import re
 import sqlite3
 from datetime import datetime, timezone
